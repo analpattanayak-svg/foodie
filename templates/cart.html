@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}Your Cart{% endblock %}{% block content %}
+<h2 class="fw-bold mb-4">Your cart</h2>
+{% if items %}<form method="post" action="{{ url_for('update_cart') }}"><div class="table-responsive"><table class="table align-middle">
+<thead><tr><th>Item</th><th>Price</th><th style="width:130px">Quantity</th><th>Total</th></tr></thead><tbody>
+{% for p in items %}<tr><td>{{ p.emoji }} {{ p.name }}</td><td>₹{{ p.price }}</td><td><input class="form-control" type="number" min="0" max="20" name="qty_{{ p.id }}" value="{{ p.qty }}"></td><td>₹{{ p.item_total }}</td></tr>{% endfor %}
+</tbody></table></div><button class="btn btn-outline-dark">Update cart</button></form>
+<div class="cart-total ms-auto mt-4"><h4>Total: ₹{{ total }}</h4><a class="btn btn-warning fw-semibold w-100" href="{{ url_for('checkout') }}">Proceed to checkout</a></div>
+{% else %}<div class="empty-state"><div>🛒</div><h4>Your cart is empty</h4><a class="btn btn-warning" href="{{ url_for('home') }}">Browse food</a></div>{% endif %}
+{% endblock %}

@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Checkout{% endblock %}{% block content %}
+<div class="row g-4"><div class="col-lg-7"><div class="panel"><h2 class="fw-bold mb-3">Delivery details</h2>
+<form method="post"><label class="form-label">Full delivery address</label><textarea class="form-control mb-3" rows="4" name="address" placeholder="House / street / area / city / PIN code" required></textarea>
+<p class="small text-muted">Demo checkout: no real payment will be collected.</p><button class="btn btn-warning fw-semibold">Place order · ₹{{ total }}</button></form></div></div>
+<div class="col-lg-5"><div class="panel"><h4>Order summary</h4>{% for p in items %}<div class="d-flex justify-content-between py-2"><span>{{ p.name }} × {{ p.qty }}</span><b>₹{{ p.price * p.qty }}</b></div>{% endfor %}<hr><h5 class="d-flex justify-content-between"><span>Total</span><span>₹{{ total }}</span></h5></div></div></div>
+{% endblock %}

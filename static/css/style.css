@@ -1,0 +1,13 @@
+:root{--ink:#202124;--orange:#ffb02e;--cream:#fff8ed;--green:#1f6b50}
+body{background:#fffdf9;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.site-nav{background:#183d32}.navbar-brand{font-size:1.35rem}.hero{background:linear-gradient(120deg,#fff0d7,#ffe2b1);border-radius:26px;overflow:hidden}
+.eyebrow{font-size:.72rem;letter-spacing:.16em;font-weight:800;color:#a45e00}.hero-food{font-size:clamp(3rem,8vw,6rem);filter:drop-shadow(0 12px 10px #b77b3a44)}
+.category-chip{padding:9px 18px;border:1px solid #e7dfd3;border-radius:30px;color:#343434;text-decoration:none;background:white;font-weight:600}.category-chip.active,.category-chip:hover{background:#183d32;color:white;border-color:#183d32}
+.food-card,.panel,.auth-card,.tracking-card{background:white;border:1px solid #eee8df;border-radius:18px;box-shadow:0 8px 24px #32200a0a}
+.food-card{overflow:hidden;transition:transform .2s,box-shadow .2s}.food-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #32200a14}.food-emoji{height:150px;background:linear-gradient(135deg,#fff1dc,#fce4c0);display:grid;place-items:center;font-size:5rem}.price{font-size:1.2rem;font-weight:800;color:var(--green)}
+.auth-card{max-width:460px;padding:30px}.form-control{padding:11px;border-color:#e4ded4}.form-control:focus{border-color:#d99a35;box-shadow:0 0 0 .2rem #ffb02e30}
+.panel{padding:24px}.cart-total{max-width:330px}.empty-state{text-align:center;padding:65px 15px;background:#fff;border:1px dashed #ddd;border-radius:18px}.empty-state div{font-size:3rem;margin-bottom:12px}
+.tracking-card{padding:28px;overflow:hidden}.road{height:180px;position:relative;background:linear-gradient(#f4f0e8 0 42%,#dedbd3 42% 100%);border-radius:14px;overflow:hidden}.road-line{position:absolute;top:67%;left:0;right:0;border-top:4px dashed #fff}.rider{position:absolute;top:35%;left:4%;font-size:3rem;animation:ride 8s ease-in-out infinite alternate}
+@keyframes ride{from{left:4%;transform:scaleX(1)}to{left:84%;transform:scaleX(1)}}
+.footer{background:#183d32;color:#e9f1ed}
+@media(max-width:576px){.hero{border-radius:18px}.hero-food{padding-top:25px}.auth-card{padding:22px}}
